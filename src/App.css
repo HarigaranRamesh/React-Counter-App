@@ -1,71 +1,55 @@
-/* Import Google Font */
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
-
 body {
-  background: #1e293b;
-  font-family: "Poppins", sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
   margin: 0;
-  color: #fff;
 }
 
-.app-container {
-  background: #0f172a;
+.container {
   padding: 2rem;
-  border-radius: 12px;
   text-align: center;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-  width: 320px;
 }
 
 .title {
-  font-size: 1.8rem;
-  font-weight: 600;
-  margin-bottom: 1.5rem;
+  margin: 0 0 1.5rem;
 }
 
 .counter-display {
-  font-size: 3rem;
-  font-weight: bold;
-  color: #fff;
   margin-bottom: 1.5rem;
+  font-size: 3.5rem;
 }
 
-.button-group {
+.btn-group {
   display: flex;
-  justify-content: space-between;
-  gap: 10px;
+  gap: 20px;
+}
+
+.btn-group button {
+  padding: 0.75rem 1.3rem;
+  font-size: 1.2rem;
 }
 
 .btn {
   flex: 1;
-  padding: 0.7rem;
-  font-size: 1.2rem;
+  padding: 3rem;
+  font-size: 1.7rem;
   font-weight: 600;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: opacity 0.15s ease;
+  border-radius: 30px;
 }
 
-.btn:hover {
-  opacity: 0.9;
-}
-
-.increment {
+.btn-increment {
   background: #22c55e;
   color: #fff;
 }
 
-.decrement {
+.btn-decrement {
   background: #ef4444;
   color: #fff;
+
 }
 
-.reset {
+.btn-reset {
   background: #64748b;
   color: #fff;
 }
